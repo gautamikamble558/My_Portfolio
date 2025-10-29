@@ -1,0 +1,40 @@
+#home {
+    text-align: center;  /* Center ALL content in the #home section */
+    margin-top: 40px;    /* Adds spacing from the navbar */
+}
+
+#home img {
+    border-radius: 50%;
+    width: 220px;        /* Increase width for a larger image */
+    height: 220px;       /* Match height for circle shape */
+    margin: 24px auto 18px auto; /* Center image and add vertical spacing */
+    border: 4px solid #38bdf8; 
+    display: block;
+    object-fit: cover;   /* Ensures the face fills the circle nicely */
+    background: #222a35; /* fallback bg color in case of transparency */
+}
+
+#home h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+#home h2 {
+    font-size: 20px;
+    color: #94a3b8;
+    margin-top: 0;
+}
+
+.tagline {
+    font-size: 20px;
+    color: #38bdf8;
+    margin: 20px 0 10px 0;
+}
+
+.intro {
+    max-width: 600px;
+    margin: 0 auto 24px auto;
+    line-height: 1.6;
+    color: #e2e8f0;
+    text-align: center;
+}

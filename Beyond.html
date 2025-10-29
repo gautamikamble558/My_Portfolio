@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Beyond Academics</title>
+<link rel="stylesheet" href="style.css" />
+<style>
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  .card {
+    width: 280px;
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    padding: 16px;
+    text-align: center;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  .card img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  .card h3 {
+    margin: 12px 0 8px 0;
+  }
+  .back-btn {
+    background-color: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px;
+    display: inline-block;
+  }
+  .back-btn:hover {
+    background-color: #0ea5e9;
+  }
+</style>
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+<button class="back-btn" onclick="goBack()" data-aos="fade-right" data-aos-duration="600">← Back</button>
+
+<h1 style="text-align:center;" data-aos="fade-up" data-aos-duration="800">Beyond Academics</h1>
+<div class="cards" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+  <a href="activities.html#activity1" class="card" onclick="localStorage.setItem('showActivity', 'activity1')" data-aos="zoom-in" data-aos-delay="300">
+    <img src="Assets/cybersecurity_session.jpg" alt="Cybersecurity Awareness" />
+    <h3>Cybersecurity Awareness Sessions</h3>
+    <p>Engaged 500+ students across 7+ schools and colleges on online safety and ethical tech use.</p>
+  </a>
+  <a href="activities.html#activity2" class="card" onclick="localStorage.setItem('showActivity', 'activity2')" data-aos="zoom-in" data-aos-delay="400">
+    <img src="Assets/health_camp_event.jpg" alt="Health Awareness Camp" />
+    <h3>Health Awareness Camp</h3>
+    <p>Volunteered in “Aarogya Jana Jagruti Kaaryashala” to raise women's health awareness at Mharal village.</p>
+  </a>
+</div>
+
+<script>
+function goBack() {
+  if (window.history.length > 1) {
+    window.history.back();
+  } else {
+    window.location.href = 'index.html'; // fallback homepage if no history
+  }
+}
+</script>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>About Gautami Kamble</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* Full page dark blue background with overall text color */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: #0f172a; /* dark blue background for entire page */
+            color: #cbd5e1; /* light text */
+            font-family: 'Segoe UI', Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 20;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            margin: 0 12px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        nav a.active, nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #1e293b; /* container dark blue */
+            border-radius: 12px;
+            box-shadow: 0 6px 36px rgba(40, 169, 255, 0.09);
+        }
+
+        h1 {
+            text-align: center;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        p, ul {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #dbeafe;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: disc;
+            padding-left: 25px;
+        }
+
+        ul li {
+            margin-bottom: 12px;
+        }
+
+        .highlight {
+            color: #38bdf8;
+            font-weight: 700;
+        }
+
+        /* Responsive for small screens */
+        @media (max-width: 600px) {
+            section {
+                margin: 20px;
+                padding: 20px;
+            }
+            p, ul {
+                font-size: 16px;
+            }
+        }
+    </style>
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section data-aos="fade-up" data-aos-duration="800">
+        <h1>About Me 🚀</h1>
+        <p>
+            I’m <strong class="highlight">Gautami Kamble</strong>, a passionate <strong class="highlight">BSc IT student</strong> specializing in 
+            <strong class="highlight">cybersecurity, ethical hacking</strong>, and <strong class="highlight">digital forensics</strong>. 
+            I love exploring the digital world 🔍 and making it safer for everyone.
+        </p>
+        <p>
+            My journey involves:
+            <ul>
+                <li>Hands-on projects and workshops 🛠️</li>
+                <li>Self-study and certifications 📚</li>
+                <li>Continuous learning in cybersecurity 🔐</li>
+            </ul>
+        </p>
+        <h2>Interests & Hobbies 🎯</h2>
+        <p>
+            Exploring new cybersecurity tools 🔧, diving into encryption tech 🔐, and maintaining a healthy lifestyle 🏃‍♀️ through regular gymming.
+        </p>
+    </section>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

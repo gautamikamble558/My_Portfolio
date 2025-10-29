@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>My Projects</title>
+<style>
+  body {
+    margin: 0;
+    background-color: #0f172a; /* dark blue */
+    color: #cbd5e1;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+  nav {
+    background: #1e293b;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    transition: color 0.3s;
+  }
+  nav a.active, nav a:hover {
+    color: #38bdf8;
+  }
+  section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  .project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+  .project-card {
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 6px 36px rgba(40,169,255,0.09);
+    width: 260px;
+    overflow: hidden;
+    transition: transform 0.3s;
+  }
+  .project-card:hover {
+    transform: translateY(-6px);
+  }
+  .project-image {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+  }
+  .project-content {
+    padding: 16px;
+    color: #cbd5e1;
+  }
+  .project-title {
+    font-size: 20px;
+    margin: 0 0 12px 0;
+    color: #38bdf8;
+  }
+  .project-description {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .project-link {
+    margin-top: 12px;
+    display: inline-block;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .project-link:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 600px) {
+    .project-card {
+      width: 100%;
+    }
+  }
+</style>
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="certifications.html">Certifications</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section data-aos="fade-up" data-aos-duration="800">
+    <h1>My Projects 🚀</h1>
+    <div class="project-grid" data-aos="fade-up" data-aos-delay="200">
+      <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+        <img src="Assets/project1-thumbnail.jpg" alt="Cybersecurity Tool" class="project-image" />
+        <div class="project-content">
+          <h2 class="project-title">Cybersecurity Tool</h2>
+          <p class="project-description">Tool to detect and patch network vulnerabilities efficiently.</p>
+          <a href="https://github.com/yourusername/cybersecurity-tool" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+      <div class="project-card" data-aos="zoom-in" data-aos-delay="400">
+        <img src="Assets/project2-thumbnail.jpg" alt="Portfolio Website" class="project-image" />
+        <div class="project-content">
+          <h2 class="project-title">Portfolio Website</h2>
+          <p class="project-description">My personal portfolio built with responsive design and dark theme.</p>
+          <a href="https://github.com/yourusername/portfolio-website" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+      <!-- Add more projects here -->
+    </div>
+  </section>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>

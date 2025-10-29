@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Contact — Gautami Kamble</title>
+<link rel="stylesheet" href="style.css" />
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<style>
+  /* Your existing styles ... (unchanged) */
+  #contact {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #1e293b;
+    border-radius: 12px;
+    box-shadow: 0 6px 36px rgba(40,169,255,0.09);
+    color: #cbd5e1;
+    text-align: center;
+  }
+
+  #contact h1 {
+    margin-bottom: 20px;
+  }
+
+  #contact p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  /* Contact Info List Style */
+  #contact ul {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #contact ul li {
+    background: #0f172a;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(38, 122, 230, 0.6);
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #contact ul li a {
+    color: #0ea5e9;
+    text-decoration: none;
+    font-weight: 600;
+    word-break: break-word;
+  }
+
+  #contact ul li a:hover {
+    text-decoration: underline;
+  }
+
+  /* Icon styling */
+  .contact-icon {
+    font-size: 24px;
+    color: #38bdf8;
+  }
+
+  /* Responsive adjustments... (unchanged) */
+  @media (max-width: 480px) {
+    #contact ul {
+      max-width: 90%;
+    }
+    #contact ul li {
+      flex-direction: column;
+      font-size: 16px;
+    }
+  }
+</style>
+</head>
+<body>
+<!-- Navigation ... (unchanged) -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a href="skills.html">Skills</a>
+  <a href="certifications.html">Certifications</a>
+  <a href="contact.html" class="active">Contact</a>
+</nav>
+
+<!-- Contact Section with AOS -->
+<section id="contact" data-aos="fade-up" data-aos-duration="800">
+  <h1>Contact Me</h1>
+  <p>You can reach me through the following:</p>
+  <ul>
+    <li><span class="contact-icon">📧</span>Email: <a href="mailto:gautami.kamble@example.com">gautami.kamble@example.com</a></li>
+    <li><span class="contact-icon">🔗</span>LinkedIn: <a href="https://linkedin.com/in/gautamikamble" target="_blank" rel="noopener noreferrer">linkedin.com/in/gautamikamble</a></li>
+  </ul>
+</section>
+
+<!-- AOS JS and initialization -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

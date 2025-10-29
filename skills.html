@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Skills — Gautami Kamble</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* Override for Skills page specific styling */
+        #skills {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #1e293b; /* dark blue container */
+            border-radius: 12px;
+            box-shadow: 0 6px 36px rgba(40,169,255,0.09);
+            color: #cbd5e1;
+        }
+        #skills h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        #skills ul {
+            list-style-type: disc;
+            padding-left: 25px;
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: auto;
+            color: #dbeafe;
+        }
+        /* Responsive adjustment */
+        @media (max-width: 600px) {
+            #skills {
+                margin: 20px;
+                padding: 20px;
+            }
+            #skills ul {
+                font-size: 16px;
+            }
+        }
+    </style>
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html" class="active">Skills</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section id="skills" data-aos="fade-up" data-aos-duration="800">
+        <h1>My Skills</h1>
+        <ul>
+            <li>Python programming (basic to intermediate)</li>
+            <li>Web Development: HTML and CSS</li>
+            <li>Cybersecurity fundamentals</li>
+            <li>Digital forensics (beginner level)</li>
+            <li>Problem-solving and logical reasoning</li>
+            <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+            <li>Public speaking and teaching (workshop experience)</li>
+        </ul>
+    </section>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>

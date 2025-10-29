@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Activities Details</title>
+<style>
+  body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 16px;
+  }
+  .back-btn {
+    background-color: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .back-btn:hover {
+    background-color: #0ea5e9;
+    transform: translateY(-2px);
+  }
+  section {
+    display: none;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #333;
+  }
+  section.active {
+    display: block;
+  }
+  section h2 {
+    margin-top: 0;
+    border-left: 5px solid #38bdf8;
+    padding-left: 10px;
+  }
+  p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  video, img {
+    max-width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: block;
+  }
+  a.download-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #38bdf8;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  a.download-link:hover {
+    background-color: #0ea5e9;
+  }
+</style>
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<script>
+  function showCorrectActivity() {
+    const activityToShow = localStorage.getItem('showActivity') || 'activity1';
+    document.querySelectorAll('section').forEach(el => el.classList.remove('active'));
+    const selected = document.getElementById(activityToShow);
+    if (selected) {
+      selected.classList.add('active');
+    }
+  }
+
+  function goBack() {
+    if (window.history.length > 1) {
+      window.history.back();
+    } else {
+      window.location.href = 'beyond.html';
+    }
+  }
+
+  window.onload = showCorrectActivity;
+</script>
+</head>
+<body>
+
+<button class="back-btn" onclick="goBack()" data-aos="fade-right" data-aos-duration="600">← Back</button>
+
+<section id="activity1" data-aos="fade-up" data-aos-duration="800">
+  <h2>Cybersecurity Awareness Sessions (500+ Students)</h2>
+  <p>Conducted sessions across 7+ schools/colleges on online safety, cyber hygiene, and ethical use of technology.</p>
+  <video src="Assets/video1.mp4" controls></video>
+  <a href="Assets/video1.mp4" download="cybersecurity_video.mp4" class="download-link" target="_blank">Download Video</a>
+  <img src="Assets/cybersecurity_session.jpg" alt="Cybersecurity Awareness" />
+  <a href="Assets/cybersecurity_session.jpg" download="cybersecurity_session.jpg" class="download-link" target="_blank">Download Image</a>
+  <a href="Assets/doc1.pdf" download="cybersecurity_report.pdf" class="download-link" target="_blank">Download Report</a>
+</section>
+
+<section id="activity2" data-aos="fade-up" data-aos-duration="800">
+  <h2>[translate:Health Awareness Camp — “Aarogya Jana Jagruti Kaaryashala”]</h2>
+  <p>Volunteered in organizing a women's health awareness camp in Mharal village.</p>
+  <video src="Assets/video2.mp4" controls></video>
+  <a href="Assets/video2.mp4" download="health_camp_video.mp4" class="download-link" target="_blank">Download Video</a>
+  <img src="Assets/health_camp_event.jpg" alt="Health Awareness Camp" />
+  <a href="Assets/health_camp_event.jpg" download="health_camp_event.jpg" class="download-link" target="_blank">Download Image</a>
+  <a href="Assets/doc2.pdf" download="health_camp_presentation.pdf" class="download-link" target="_blank">Download Presentation</a>
+</section>
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
